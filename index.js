@@ -68,8 +68,18 @@ app.delete('/api/customers/:id', (req, res) => {
     res.json({ message: 'Customer deleted' });
 });
 
+/**
+ * Test route for API
+ */
 app.get('/api/test', (req, res) => {
     res.json({ message: 'Backend is working at https://api.ayodh.site' });
+});
+
+/**
+ * Root route for success message
+ */
+app.get('/', (req, res) => {
+    res.json({ message: 'Backend is running successfully! Use /api/* for API endpoints.' });
 });
 
 const PORT = 3000;
