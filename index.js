@@ -68,7 +68,6 @@ app.delete('/api/customers/:id', (req, res) => {
     res.json({ message: 'Customer deleted' });
 });
 
-// Test route to confirm backend works
 app.get('/api/test', (req, res) => {
     res.json({ message: 'Backend is working at https://api.ayodh.site' });
 });
